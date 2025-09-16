@@ -46,11 +46,11 @@ export default function ListTodoss() {
   };
 
   const deleteTodos = async (id: number) => {
-    const isConfirmDelete = confirm(`Bạn chắc chắn muốn xóa công việc #${id}?`);
+    const isConfirmDelete = confirm(`Bạn chắc chắn muốn xóa công việc ${id} ko`);
     if (isConfirmDelete) {
       try {
         setLoading(true);
-        await axios.delete(`http://localhost:8080/todos/${id}`); // ✅ sửa lại thành delete
+        await axios.delete(`http://localhost:8080/todos/${id}`); 
         alert("Xóa thành công");
         fetchTodos();
       } catch (error) {
