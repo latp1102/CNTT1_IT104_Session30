@@ -1,0 +1,44 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Quét nhà",
+      "completed": true
+    },
+    {
+      "id": 2,
+      "title": "Giặt quần áo",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Nấu cơm",
+      "completed": true
+    },
+    {
+      "id": 4,
+      "title": "Rửa bát",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Học bài",
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Tưới cây",
+      "completed": true
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
